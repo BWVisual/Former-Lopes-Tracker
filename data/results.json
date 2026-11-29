@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:13:47.234620+00:00",
+  "updated_at": "2026-11-29T22:13:00.053280+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -87,6 +87,78 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401926869:dennis-evans",
+      "event_id": "401926869",
+      "date": "2026-11-29T19:30Z",
+      "name": "Dennis Evans",
+      "league": "d1",
+      "team": "Oregon State",
+      "gcu_years": "2024–26",
+      "opponent": "Milwaukee",
+      "home": true,
+      "score_for": "85",
+      "score_against": "76",
+      "outcome": "W",
+      "pts": "2",
+      "reb": "3",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "11"
+        },
+        {
+          "label": "PTS",
+          "value": "2"
+        },
+        {
+          "label": "FG",
+          "value": "1-2"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "3"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "0"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "3"
+        },
+        {
+          "label": "PF",
+          "value": "1"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401926869"
+    },
     {
       "id": "d1:401917968:evan-boisdur",
       "event_id": "401917968",
