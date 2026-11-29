@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:42:42.581263+00:00",
+  "updated_at": "2026-11-29T03:44:36.857865+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -87,6 +87,150 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401917968:evan-boisdur",
+      "event_id": "401917968",
+      "date": "2026-11-29T01:00Z",
+      "name": "Evan Boisdur",
+      "league": "d1",
+      "team": "Abilene Christian",
+      "gcu_years": "2025–26",
+      "opponent": "Dallas",
+      "home": true,
+      "score_for": "106",
+      "score_against": "62",
+      "outcome": "W",
+      "pts": "14",
+      "reb": "1",
+      "ast": "1",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "20"
+        },
+        {
+          "label": "PTS",
+          "value": "14"
+        },
+        {
+          "label": "FG",
+          "value": "4-6"
+        },
+        {
+          "label": "3PT",
+          "value": "3-4"
+        },
+        {
+          "label": "FT",
+          "value": "3-4"
+        },
+        {
+          "label": "REB",
+          "value": "1"
+        },
+        {
+          "label": "AST",
+          "value": "1"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "1"
+        },
+        {
+          "label": "PF",
+          "value": "1"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917968"
+    },
+    {
+      "id": "d1:401916308:sammie-yeanay",
+      "event_id": "401916308",
+      "date": "2026-11-29T01:00Z",
+      "name": "Sammie Yeanay",
+      "league": "d1",
+      "team": "California",
+      "gcu_years": "",
+      "opponent": "Minnesota",
+      "home": false,
+      "score_for": "66",
+      "score_against": "54",
+      "outcome": "W",
+      "pts": "7",
+      "reb": "3",
+      "ast": "1",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "20"
+        },
+        {
+          "label": "PTS",
+          "value": "7"
+        },
+        {
+          "label": "FG",
+          "value": "2-5"
+        },
+        {
+          "label": "3PT",
+          "value": "0-1"
+        },
+        {
+          "label": "FT",
+          "value": "3-4"
+        },
+        {
+          "label": "REB",
+          "value": "3"
+        },
+        {
+          "label": "AST",
+          "value": "1"
+        },
+        {
+          "label": "TO",
+          "value": "2"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "2"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401916308"
+    },
     {
       "id": "d1:401911459:styles-phipps",
       "event_id": "401911459",
