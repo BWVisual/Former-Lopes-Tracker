@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:06:25.204403+00:00",
+  "updated_at": "2026-11-29T00:04:49.159991+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -87,6 +87,154 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401911459:styles-phipps",
+      "event_id": "401911459",
+      "date": "2026-11-28T22:00Z",
+      "name": "Styles Phipps",
+      "league": "d1",
+      "team": "Nevada",
+      "gcu_years": "",
+      "opponent": "Cal Poly Humboldt",
+      "home": true,
+      "score_for": "87",
+      "score_against": "51",
+      "outcome": "W",
+      "pts": "8",
+      "reb": "2",
+      "ast": "9",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "28"
+        },
+        {
+          "label": "PTS",
+          "value": "8"
+        },
+        {
+          "label": "FG",
+          "value": "4-6"
+        },
+        {
+          "label": "3PT",
+          "value": "0-1"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "2"
+        },
+        {
+          "label": "AST",
+          "value": "9"
+        },
+        {
+          "label": "TO",
+          "value": "3"
+        },
+        {
+          "label": "STL",
+          "value": "2"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "2"
+        },
+        {
+          "label": "PF",
+          "value": "0"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911459"
+    },
+    {
+      "id": "gleague:401914612:gabe-mcglothan",
+      "event_id": "401914612",
+      "date": "2026-11-28T22:00Z",
+      "name": "Gabe McGlothan",
+      "league": "gleague",
+      "team": "Maine Celtics",
+      "gcu_years": "",
+      "opponent": "Long Island",
+      "home": false,
+      "score_for": "96",
+      "score_against": "112",
+      "outcome": "L",
+      "pts": "13",
+      "reb": "9",
+      "ast": "1",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "26"
+        },
+        {
+          "label": "PTS",
+          "value": "13"
+        },
+        {
+          "label": "FG",
+          "value": "4-6"
+        },
+        {
+          "label": "3PT",
+          "value": "1-2"
+        },
+        {
+          "label": "FT",
+          "value": "2-2"
+        },
+        {
+          "label": "REB",
+          "value": "9"
+        },
+        {
+          "label": "AST",
+          "value": "1"
+        },
+        {
+          "label": "TO",
+          "value": "4"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "3"
+        },
+        {
+          "label": "DREB",
+          "value": "6"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        },
+        {
+          "label": "+/-",
+          "value": "-14"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401914612"
+    },
     {
       "id": "d1:401917549:dusty-stromer",
       "event_id": "401917549",
