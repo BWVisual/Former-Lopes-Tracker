@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:55:33.223452+00:00",
+  "updated_at": "2026-12-01T03:02:20.114800+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -87,6 +87,154 @@
     }
   ],
   "games": [
+    {
+      "id": "gleague:401914627:gabe-mcglothan",
+      "event_id": "401914627",
+      "date": "2026-12-01T00:00Z",
+      "name": "Gabe McGlothan",
+      "league": "gleague",
+      "team": "Maine Celtics",
+      "gcu_years": "",
+      "opponent": "College Park",
+      "home": false,
+      "score_for": "105",
+      "score_against": "103",
+      "outcome": "W",
+      "pts": "21",
+      "reb": "8",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "36"
+        },
+        {
+          "label": "PTS",
+          "value": "21"
+        },
+        {
+          "label": "FG",
+          "value": "8-18"
+        },
+        {
+          "label": "3PT",
+          "value": "2-7"
+        },
+        {
+          "label": "FT",
+          "value": "2-2"
+        },
+        {
+          "label": "REB",
+          "value": "8"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "4"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "4"
+        },
+        {
+          "label": "OREB",
+          "value": "5"
+        },
+        {
+          "label": "DREB",
+          "value": "3"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        },
+        {
+          "label": "+/-",
+          "value": "-9"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401914627"
+    },
+    {
+      "id": "d1:401920687:isaiah-shaw",
+      "event_id": "401920687",
+      "date": "2026-11-30T23:30Z",
+      "name": "Isaiah Shaw",
+      "league": "d1",
+      "team": "Connecticut",
+      "gcu_years": "",
+      "opponent": "Rider",
+      "home": true,
+      "score_for": "103",
+      "score_against": "49",
+      "outcome": "W",
+      "pts": "0",
+      "reb": "0",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "2"
+        },
+        {
+          "label": "PTS",
+          "value": "0"
+        },
+        {
+          "label": "FG",
+          "value": "0-0"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "0"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "0"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "0"
+        },
+        {
+          "label": "PF",
+          "value": "0"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920687"
+    },
     {
       "id": "d1:401917552:austin-maurer",
       "event_id": "401917552",
