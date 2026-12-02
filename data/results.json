@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:00:39.198715+00:00",
+  "updated_at": "2026-12-02T18:17:03.165625+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -87,6 +87,82 @@
     }
   ],
   "games": [
+    {
+      "id": "gleague:401914633:gabe-mcglothan",
+      "event_id": "401914633",
+      "date": "2026-12-02T16:00Z",
+      "name": "Gabe McGlothan",
+      "league": "gleague",
+      "team": "Maine Celtics",
+      "gcu_years": "",
+      "opponent": "College Park",
+      "home": false,
+      "score_for": "114",
+      "score_against": "112",
+      "outcome": "W",
+      "pts": "35",
+      "reb": "12",
+      "ast": "4",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "37"
+        },
+        {
+          "label": "PTS",
+          "value": "35"
+        },
+        {
+          "label": "FG",
+          "value": "14-20"
+        },
+        {
+          "label": "3PT",
+          "value": "4-8"
+        },
+        {
+          "label": "FT",
+          "value": "2-4"
+        },
+        {
+          "label": "REB",
+          "value": "12"
+        },
+        {
+          "label": "AST",
+          "value": "4"
+        },
+        {
+          "label": "TO",
+          "value": "3"
+        },
+        {
+          "label": "STL",
+          "value": "2"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "6"
+        },
+        {
+          "label": "DREB",
+          "value": "6"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        },
+        {
+          "label": "+/-",
+          "value": "+1"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401914633"
+    },
     {
       "id": "d1:401917555:dusty-stromer",
       "event_id": "401917555",
