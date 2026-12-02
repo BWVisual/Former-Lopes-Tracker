@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T20:28:19.050220+00:00",
+  "updated_at": "2026-12-02T21:11:41.448247+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -84,6 +84,12 @@
       "league": "gleague",
       "team": "Maine Celtics",
       "gcu_years": ""
+    },
+    {
+      "name": "Tyon Grant-Foster",
+      "league": "gleague",
+      "team": "Sioux Falls Skyforce",
+      "gcu_years": "2023–25"
     }
   ],
   "games": [
