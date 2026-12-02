@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:46:23.807447+00:00",
+  "updated_at": "2026-12-02T04:52:07.384063+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -87,6 +87,150 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401917555:dusty-stromer",
+      "event_id": "401917555",
+      "date": "2026-12-02T02:30Z",
+      "name": "Dusty Stromer",
+      "league": "d1",
+      "team": "San Diego",
+      "gcu_years": "2025–26",
+      "opponent": "Hawai'i",
+      "home": true,
+      "score_for": "69",
+      "score_against": "68",
+      "outcome": "W",
+      "pts": "9",
+      "reb": "4",
+      "ast": "1",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "34"
+        },
+        {
+          "label": "PTS",
+          "value": "9"
+        },
+        {
+          "label": "FG",
+          "value": "1-7"
+        },
+        {
+          "label": "3PT",
+          "value": "1-5"
+        },
+        {
+          "label": "FT",
+          "value": "6-6"
+        },
+        {
+          "label": "REB",
+          "value": "4"
+        },
+        {
+          "label": "AST",
+          "value": "1"
+        },
+        {
+          "label": "TO",
+          "value": "2"
+        },
+        {
+          "label": "STL",
+          "value": "3"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "3"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917555"
+    },
+    {
+      "id": "d1:401917969:evan-boisdur",
+      "event_id": "401917969",
+      "date": "2026-12-02T01:00Z",
+      "name": "Evan Boisdur",
+      "league": "d1",
+      "team": "Abilene Christian",
+      "gcu_years": "2025–26",
+      "opponent": "Pepperdine",
+      "home": true,
+      "score_for": "71",
+      "score_against": "62",
+      "outcome": "W",
+      "pts": "17",
+      "reb": "1",
+      "ast": "8",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "32"
+        },
+        {
+          "label": "PTS",
+          "value": "17"
+        },
+        {
+          "label": "FG",
+          "value": "6-13"
+        },
+        {
+          "label": "3PT",
+          "value": "1-5"
+        },
+        {
+          "label": "FT",
+          "value": "4-5"
+        },
+        {
+          "label": "REB",
+          "value": "1"
+        },
+        {
+          "label": "AST",
+          "value": "8"
+        },
+        {
+          "label": "TO",
+          "value": "2"
+        },
+        {
+          "label": "STL",
+          "value": "2"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "1"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917969"
+    },
     {
       "id": "gleague:401914627:gabe-mcglothan",
       "event_id": "401914627",
