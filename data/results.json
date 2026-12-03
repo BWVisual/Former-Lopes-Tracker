@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:58:29.861207+00:00",
+  "updated_at": "2026-12-03T05:00:18.732994+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,294 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401911460:styles-phipps",
+      "event_id": "401911460",
+      "date": "2026-12-03T03:00Z",
+      "name": "Styles Phipps",
+      "league": "d1",
+      "team": "Nevada",
+      "gcu_years": "",
+      "opponent": "Pacific",
+      "home": true,
+      "score_for": "79",
+      "score_against": "64",
+      "outcome": "W",
+      "pts": "4",
+      "reb": "2",
+      "ast": "6",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "27"
+        },
+        {
+          "label": "PTS",
+          "value": "4"
+        },
+        {
+          "label": "FG",
+          "value": "2-6"
+        },
+        {
+          "label": "3PT",
+          "value": "0-1"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "2"
+        },
+        {
+          "label": "AST",
+          "value": "6"
+        },
+        {
+          "label": "TO",
+          "value": "4"
+        },
+        {
+          "label": "STL",
+          "value": "3"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "1"
+        },
+        {
+          "label": "PF",
+          "value": "0"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911460"
+    },
+    {
+      "id": "d1:401920811:austin-maurer",
+      "event_id": "401920811",
+      "date": "2026-12-03T02:15Z",
+      "name": "Austin Maurer",
+      "league": "d1",
+      "team": "Stanford",
+      "gcu_years": "",
+      "opponent": "Texas A&M",
+      "home": false,
+      "score_for": "72",
+      "score_against": "75",
+      "outcome": "L",
+      "pts": "12",
+      "reb": "9",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "23"
+        },
+        {
+          "label": "PTS",
+          "value": "12"
+        },
+        {
+          "label": "FG",
+          "value": "6-7"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "9"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "2"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "8"
+        },
+        {
+          "label": "PF",
+          "value": "5"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920811"
+    },
+    {
+      "id": "d1:401918058:sammie-yeanay",
+      "event_id": "401918058",
+      "date": "2026-12-03T02:00Z",
+      "name": "Sammie Yeanay",
+      "league": "d1",
+      "team": "California",
+      "gcu_years": "",
+      "opponent": "Utah",
+      "home": false,
+      "score_for": "78",
+      "score_against": "74",
+      "outcome": "W",
+      "pts": "5",
+      "reb": "1",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "20"
+        },
+        {
+          "label": "PTS",
+          "value": "5"
+        },
+        {
+          "label": "FG",
+          "value": "2-3"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "1-2"
+        },
+        {
+          "label": "REB",
+          "value": "1"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "2"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "0"
+        },
+        {
+          "label": "PF",
+          "value": "1"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401918058"
+    },
+    {
+      "id": "d1:401911256:braylon-johnson",
+      "event_id": "401911256",
+      "date": "2026-12-03T01:00Z",
+      "name": "Braylon Johnson",
+      "league": "d1",
+      "team": "Arkansas-Pine Bluff",
+      "gcu_years": "",
+      "opponent": "Saint Louis",
+      "home": false,
+      "score_for": "65",
+      "score_against": "110",
+      "outcome": "L",
+      "pts": "0",
+      "reb": "1",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "9"
+        },
+        {
+          "label": "PTS",
+          "value": "0"
+        },
+        {
+          "label": "FG",
+          "value": "0-1"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "1"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "1"
+        },
+        {
+          "label": "PF",
+          "value": "1"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911256"
+    },
     {
       "id": "gleague:401914633:gabe-mcglothan",
       "event_id": "401914633",
