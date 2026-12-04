@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:22:25.295614+00:00",
+  "updated_at": "2026-12-04T10:43:00.155914+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,78 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401917375:noah-amenhauser",
+      "event_id": "401917375",
+      "date": "2026-12-04T03:00Z",
+      "name": "Noah Amenhauser",
+      "league": "d1",
+      "team": "Long Beach State",
+      "gcu_years": "",
+      "opponent": "Utah Valley",
+      "home": true,
+      "score_for": "80",
+      "score_against": "68",
+      "outcome": "W",
+      "pts": "15",
+      "reb": "6",
+      "ast": "3",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "25"
+        },
+        {
+          "label": "PTS",
+          "value": "15"
+        },
+        {
+          "label": "FG",
+          "value": "7-11"
+        },
+        {
+          "label": "3PT",
+          "value": "1-1"
+        },
+        {
+          "label": "FT",
+          "value": "0-1"
+        },
+        {
+          "label": "REB",
+          "value": "6"
+        },
+        {
+          "label": "AST",
+          "value": "3"
+        },
+        {
+          "label": "TO",
+          "value": "2"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "3"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "5"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917375"
+    },
     {
       "id": "d1:401911460:styles-phipps",
       "event_id": "401911460",
