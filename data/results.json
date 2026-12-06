@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T17:18:09.948916+00:00",
+  "updated_at": "2026-12-06T23:29:05.933394+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,226 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401920812:braylon-johnson",
+      "event_id": "401920812",
+      "date": "2026-12-06T21:00Z",
+      "name": "Braylon Johnson",
+      "league": "d1",
+      "team": "Arkansas-Pine Bluff",
+      "gcu_years": "",
+      "opponent": "Texas A&M",
+      "home": false,
+      "score_for": "42",
+      "score_against": "120",
+      "outcome": "L",
+      "pts": "5",
+      "reb": "3",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "19"
+        },
+        {
+          "label": "PTS",
+          "value": "5"
+        },
+        {
+          "label": "FG",
+          "value": "2-7"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "1-2"
+        },
+        {
+          "label": "REB",
+          "value": "3"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "3"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "2"
+        },
+        {
+          "label": "DREB",
+          "value": "1"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920812"
+    },
+    {
+      "id": "d1:401917561:austin-maurer",
+      "event_id": "401917561",
+      "date": "2026-12-06T21:00Z",
+      "name": "Austin Maurer",
+      "league": "d1",
+      "team": "Stanford",
+      "gcu_years": "",
+      "opponent": "Pacific",
+      "home": true,
+      "score_for": "62",
+      "score_against": "49",
+      "outcome": "W",
+      "pts": "9",
+      "reb": "3",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "32"
+        },
+        {
+          "label": "PTS",
+          "value": "9"
+        },
+        {
+          "label": "FG",
+          "value": "4-6"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "1-2"
+        },
+        {
+          "label": "REB",
+          "value": "3"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "3"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "2"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917561"
+    },
+    {
+      "id": "gleague:401914653:gabe-mcglothan",
+      "event_id": "401914653",
+      "date": "2026-12-06T19:00Z",
+      "name": "Gabe McGlothan",
+      "league": "gleague",
+      "team": "Maine Celtics",
+      "gcu_years": "",
+      "opponent": "Raptors",
+      "home": false,
+      "score_for": "114",
+      "score_against": "119",
+      "outcome": "L",
+      "pts": "12",
+      "reb": "4",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "28"
+        },
+        {
+          "label": "PTS",
+          "value": "12"
+        },
+        {
+          "label": "FG",
+          "value": "4-11"
+        },
+        {
+          "label": "3PT",
+          "value": "0-4"
+        },
+        {
+          "label": "FT",
+          "value": "2-3"
+        },
+        {
+          "label": "REB",
+          "value": "4"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "3"
+        },
+        {
+          "label": "DREB",
+          "value": "1"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        },
+        {
+          "label": "+/-",
+          "value": "-17"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401914653"
+    },
     {
       "id": "d1:401929193:dennis-evans",
       "event_id": "401929193",
