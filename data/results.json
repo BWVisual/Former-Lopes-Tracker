@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:50:29.413919+00:00",
+  "updated_at": "2026-12-06T00:39:41.522241+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,78 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401917560:dusty-stromer",
+      "event_id": "401917560",
+      "date": "2026-12-05T21:00Z",
+      "name": "Dusty Stromer",
+      "league": "d1",
+      "team": "San Diego",
+      "gcu_years": "2025–26",
+      "opponent": "Wyoming",
+      "home": false,
+      "score_for": "62",
+      "score_against": "65",
+      "outcome": "L",
+      "pts": "17",
+      "reb": "3",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "36"
+        },
+        {
+          "label": "PTS",
+          "value": "17"
+        },
+        {
+          "label": "FG",
+          "value": "6-11"
+        },
+        {
+          "label": "3PT",
+          "value": "2-4"
+        },
+        {
+          "label": "FT",
+          "value": "3-4"
+        },
+        {
+          "label": "REB",
+          "value": "3"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "3"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "2"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917560"
+    },
     {
       "id": "gleague:401914646:tyon-grant-foster",
       "event_id": "401914646",
