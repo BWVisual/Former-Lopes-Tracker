@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:39:41.522241+00:00",
+  "updated_at": "2026-12-06T08:20:52.172793+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,298 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401929193:dennis-evans",
+      "event_id": "401929193",
+      "date": "2026-12-06T01:30Z",
+      "name": "Dennis Evans",
+      "league": "d1",
+      "team": "Oregon State",
+      "gcu_years": "2024–26",
+      "opponent": "Southern Miss",
+      "home": true,
+      "score_for": "99",
+      "score_against": "85",
+      "outcome": "W",
+      "pts": "7",
+      "reb": "2",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "17"
+        },
+        {
+          "label": "PTS",
+          "value": "7"
+        },
+        {
+          "label": "FG",
+          "value": "1-1"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "5-6"
+        },
+        {
+          "label": "REB",
+          "value": "2"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "0"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "1"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929193"
+    },
+    {
+      "id": "gleague:401914651:tyon-grant-foster",
+      "event_id": "401914651",
+      "date": "2026-12-06T01:00Z",
+      "name": "Tyon Grant-Foster",
+      "league": "gleague",
+      "team": "Sioux Falls Skyforce",
+      "gcu_years": "2023–25",
+      "opponent": "Motor City",
+      "home": true,
+      "score_for": "106",
+      "score_against": "113",
+      "outcome": "L",
+      "pts": "4",
+      "reb": "3",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "9"
+        },
+        {
+          "label": "PTS",
+          "value": "4"
+        },
+        {
+          "label": "FG",
+          "value": "2-4"
+        },
+        {
+          "label": "3PT",
+          "value": "0-1"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "3"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "2"
+        },
+        {
+          "label": "PF",
+          "value": "0"
+        },
+        {
+          "label": "+/-",
+          "value": "-17"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401914651"
+    },
+    {
+      "id": "d1:401917970:evan-boisdur",
+      "event_id": "401917970",
+      "date": "2026-12-06T00:00Z",
+      "name": "Evan Boisdur",
+      "league": "d1",
+      "team": "Abilene Christian",
+      "gcu_years": "2025–26",
+      "opponent": "South Dakota State",
+      "home": true,
+      "score_for": "58",
+      "score_against": "75",
+      "outcome": "L",
+      "pts": "7",
+      "reb": "3",
+      "ast": "5",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "37"
+        },
+        {
+          "label": "PTS",
+          "value": "7"
+        },
+        {
+          "label": "FG",
+          "value": "3-10"
+        },
+        {
+          "label": "3PT",
+          "value": "0-2"
+        },
+        {
+          "label": "FT",
+          "value": "1-1"
+        },
+        {
+          "label": "REB",
+          "value": "3"
+        },
+        {
+          "label": "AST",
+          "value": "5"
+        },
+        {
+          "label": "TO",
+          "value": "5"
+        },
+        {
+          "label": "STL",
+          "value": "2"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "3"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917970"
+    },
+    {
+      "id": "d1:401917381:noah-amenhauser",
+      "event_id": "401917381",
+      "date": "2026-12-06T00:00Z",
+      "name": "Noah Amenhauser",
+      "league": "d1",
+      "team": "Long Beach State",
+      "gcu_years": "",
+      "opponent": "Cal State Fullerton",
+      "home": false,
+      "score_for": "91",
+      "score_against": "84",
+      "outcome": "W",
+      "pts": "15",
+      "reb": "7",
+      "ast": "3",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "26"
+        },
+        {
+          "label": "PTS",
+          "value": "15"
+        },
+        {
+          "label": "FG",
+          "value": "6-11"
+        },
+        {
+          "label": "3PT",
+          "value": "1-1"
+        },
+        {
+          "label": "FT",
+          "value": "2-2"
+        },
+        {
+          "label": "REB",
+          "value": "7"
+        },
+        {
+          "label": "AST",
+          "value": "3"
+        },
+        {
+          "label": "TO",
+          "value": "4"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "2"
+        },
+        {
+          "label": "DREB",
+          "value": "5"
+        },
+        {
+          "label": "PF",
+          "value": "4"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917381"
+    },
     {
       "id": "d1:401917560:dusty-stromer",
       "event_id": "401917560",
