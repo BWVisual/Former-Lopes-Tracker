@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T05:07:24.845781+00:00",
+  "updated_at": "2026-12-10T21:05:03.974423+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,78 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401911461:styles-phipps",
+      "event_id": "401911461",
+      "date": "2026-12-10T03:00Z",
+      "name": "Styles Phipps",
+      "league": "d1",
+      "team": "Nevada",
+      "gcu_years": "",
+      "opponent": "Loyola Marymount",
+      "home": true,
+      "score_for": "78",
+      "score_against": "68",
+      "outcome": "W",
+      "pts": "13",
+      "reb": "6",
+      "ast": "5",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "26"
+        },
+        {
+          "label": "PTS",
+          "value": "13"
+        },
+        {
+          "label": "FG",
+          "value": "2-7"
+        },
+        {
+          "label": "3PT",
+          "value": "0-2"
+        },
+        {
+          "label": "FT",
+          "value": "9-10"
+        },
+        {
+          "label": "REB",
+          "value": "6"
+        },
+        {
+          "label": "AST",
+          "value": "5"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "2"
+        },
+        {
+          "label": "DREB",
+          "value": "4"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911461"
+    },
     {
       "id": "d1:401927384:braylon-johnson",
       "event_id": "401927384",
