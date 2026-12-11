@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:05:03.974423+00:00",
+  "updated_at": "2026-12-11T10:58:00.073283+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,226 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401918060:sammie-yeanay",
+      "event_id": "401918060",
+      "date": "2026-12-11T03:00Z",
+      "name": "Sammie Yeanay",
+      "league": "d1",
+      "team": "California",
+      "gcu_years": "",
+      "opponent": "SE Louisiana",
+      "home": true,
+      "score_for": "77",
+      "score_against": "62",
+      "outcome": "W",
+      "pts": "14",
+      "reb": "8",
+      "ast": "2",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "27"
+        },
+        {
+          "label": "PTS",
+          "value": "14"
+        },
+        {
+          "label": "FG",
+          "value": "6-9"
+        },
+        {
+          "label": "3PT",
+          "value": "2-4"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "8"
+        },
+        {
+          "label": "AST",
+          "value": "2"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "3"
+        },
+        {
+          "label": "DREB",
+          "value": "5"
+        },
+        {
+          "label": "PF",
+          "value": "0"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401918060"
+    },
+    {
+      "id": "d1:401924269:noah-amenhauser",
+      "event_id": "401924269",
+      "date": "2026-12-11T00:00Z",
+      "name": "Noah Amenhauser",
+      "league": "d1",
+      "team": "Long Beach State",
+      "gcu_years": "",
+      "opponent": "Illinois State",
+      "home": false,
+      "score_for": "54",
+      "score_against": "78",
+      "outcome": "L",
+      "pts": "2",
+      "reb": "2",
+      "ast": "2",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "12"
+        },
+        {
+          "label": "PTS",
+          "value": "2"
+        },
+        {
+          "label": "FG",
+          "value": "1-4"
+        },
+        {
+          "label": "3PT",
+          "value": "0-1"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "2"
+        },
+        {
+          "label": "AST",
+          "value": "2"
+        },
+        {
+          "label": "TO",
+          "value": "0"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "2"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "2"
+        },
+        {
+          "label": "PF",
+          "value": "4"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401924269"
+    },
+    {
+      "id": "gleague:401914674:tyon-grant-foster",
+      "event_id": "401914674",
+      "date": "2026-12-11T00:00Z",
+      "name": "Tyon Grant-Foster",
+      "league": "gleague",
+      "team": "Sioux Falls Skyforce",
+      "gcu_years": "2023–25",
+      "opponent": "Noblesville",
+      "home": false,
+      "score_for": "133",
+      "score_against": "127",
+      "outcome": "W",
+      "pts": "0",
+      "reb": "6",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "12"
+        },
+        {
+          "label": "PTS",
+          "value": "0"
+        },
+        {
+          "label": "FG",
+          "value": "0-4"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "6"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "0"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "2"
+        },
+        {
+          "label": "DREB",
+          "value": "4"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        },
+        {
+          "label": "+/-",
+          "value": "+18"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401914674"
+    },
     {
       "id": "d1:401911461:styles-phipps",
       "event_id": "401911461",
