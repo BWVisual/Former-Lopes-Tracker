@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:58:00.073283+00:00",
+  "updated_at": "2026-12-12T03:55:57.178044+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,82 @@
     }
   ],
   "games": [
+    {
+      "id": "gleague:401914679:gabe-mcglothan",
+      "event_id": "401914679",
+      "date": "2026-12-12T00:00Z",
+      "name": "Gabe McGlothan",
+      "league": "gleague",
+      "team": "Maine Celtics",
+      "gcu_years": "",
+      "opponent": "Greensboro",
+      "home": true,
+      "score_for": "108",
+      "score_against": "114",
+      "outcome": "L",
+      "pts": "23",
+      "reb": "15",
+      "ast": "4",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "43"
+        },
+        {
+          "label": "PTS",
+          "value": "23"
+        },
+        {
+          "label": "FG",
+          "value": "9-24"
+        },
+        {
+          "label": "3PT",
+          "value": "2-11"
+        },
+        {
+          "label": "FT",
+          "value": "2-3"
+        },
+        {
+          "label": "REB",
+          "value": "15"
+        },
+        {
+          "label": "AST",
+          "value": "4"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "4"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "5"
+        },
+        {
+          "label": "DREB",
+          "value": "10"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        },
+        {
+          "label": "+/-",
+          "value": "+4"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401914679"
+    },
     {
       "id": "d1:401918060:sammie-yeanay",
       "event_id": "401918060",
