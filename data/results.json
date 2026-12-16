@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:02:58.557153+00:00",
+  "updated_at": "2026-12-16T22:42:42.212859+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,78 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401928400:braylon-johnson",
+      "event_id": "401928400",
+      "date": "2026-12-16T17:00Z",
+      "name": "Braylon Johnson",
+      "league": "d1",
+      "team": "Arkansas-Pine Bluff",
+      "gcu_years": "",
+      "opponent": "Ecclesia",
+      "home": true,
+      "score_for": "128",
+      "score_against": "70",
+      "outcome": "W",
+      "pts": "16",
+      "reb": "5",
+      "ast": "5",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "26"
+        },
+        {
+          "label": "PTS",
+          "value": "16"
+        },
+        {
+          "label": "FG",
+          "value": "8-10"
+        },
+        {
+          "label": "3PT",
+          "value": "0-1"
+        },
+        {
+          "label": "FT",
+          "value": "0-1"
+        },
+        {
+          "label": "REB",
+          "value": "5"
+        },
+        {
+          "label": "AST",
+          "value": "5"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "2"
+        },
+        {
+          "label": "DREB",
+          "value": "3"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401928400"
+    },
     {
       "id": "gleague:401914705:tyon-grant-foster",
       "event_id": "401914705",
