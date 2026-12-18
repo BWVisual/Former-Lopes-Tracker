@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:12:06.483410+00:00",
+  "updated_at": "2026-12-18T23:46:07.995218+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,78 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401911463:styles-phipps",
+      "event_id": "401911463",
+      "date": "2026-12-18T21:30Z",
+      "name": "Styles Phipps",
+      "league": "d1",
+      "team": "Nevada",
+      "gcu_years": "",
+      "opponent": "Colorado State",
+      "home": true,
+      "score_for": "96",
+      "score_against": "83",
+      "outcome": "W",
+      "pts": "12",
+      "reb": "3",
+      "ast": "9",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "29"
+        },
+        {
+          "label": "PTS",
+          "value": "12"
+        },
+        {
+          "label": "FG",
+          "value": "4-8"
+        },
+        {
+          "label": "3PT",
+          "value": "0-2"
+        },
+        {
+          "label": "FT",
+          "value": "4-6"
+        },
+        {
+          "label": "REB",
+          "value": "3"
+        },
+        {
+          "label": "AST",
+          "value": "9"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "2"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "2"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911463"
+    },
     {
       "id": "d1:401928401:braylon-johnson",
       "event_id": "401928401",
