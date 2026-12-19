@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:56:40.307966+00:00",
+  "updated_at": "2026-12-19T21:47:55.573532+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,82 @@
     }
   ],
   "games": [
+    {
+      "id": "gleague:401932977:tyon-grant-foster",
+      "event_id": "401932977",
+      "date": "2026-12-19T17:30Z",
+      "name": "Tyon Grant-Foster",
+      "league": "gleague",
+      "team": "Sioux Falls Skyforce",
+      "gcu_years": "2023–25",
+      "opponent": "Windy City",
+      "home": true,
+      "score_for": "137",
+      "score_against": "126",
+      "outcome": "W",
+      "pts": "4",
+      "reb": "2",
+      "ast": "1",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "6"
+        },
+        {
+          "label": "PTS",
+          "value": "4"
+        },
+        {
+          "label": "FG",
+          "value": "1-1"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "1-1"
+        },
+        {
+          "label": "REB",
+          "value": "2"
+        },
+        {
+          "label": "AST",
+          "value": "1"
+        },
+        {
+          "label": "TO",
+          "value": "2"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "2"
+        },
+        {
+          "label": "DREB",
+          "value": "0"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        },
+        {
+          "label": "+/-",
+          "value": "-2"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401932977"
+    },
     {
       "id": "d1:401911463:styles-phipps",
       "event_id": "401911463",
