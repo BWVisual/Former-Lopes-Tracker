@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:41:23.427030+00:00",
+  "updated_at": "2026-12-20T22:55:27.613982+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,78 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401918062:sammie-yeanay",
+      "event_id": "401918062",
+      "date": "2026-12-20T20:00Z",
+      "name": "Sammie Yeanay",
+      "league": "d1",
+      "team": "California",
+      "gcu_years": "",
+      "opponent": "Southern",
+      "home": true,
+      "score_for": "101",
+      "score_against": "57",
+      "outcome": "W",
+      "pts": "15",
+      "reb": "15",
+      "ast": "5",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "25"
+        },
+        {
+          "label": "PTS",
+          "value": "15"
+        },
+        {
+          "label": "FG",
+          "value": "6-13"
+        },
+        {
+          "label": "3PT",
+          "value": "1-6"
+        },
+        {
+          "label": "FT",
+          "value": "2-4"
+        },
+        {
+          "label": "REB",
+          "value": "15"
+        },
+        {
+          "label": "AST",
+          "value": "5"
+        },
+        {
+          "label": "TO",
+          "value": "2"
+        },
+        {
+          "label": "STL",
+          "value": "3"
+        },
+        {
+          "label": "BLK",
+          "value": "2"
+        },
+        {
+          "label": "OREB",
+          "value": "5"
+        },
+        {
+          "label": "DREB",
+          "value": "10"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401918062"
+    },
     {
       "id": "gleague:401932979:gabe-mcglothan",
       "event_id": "401932979",
