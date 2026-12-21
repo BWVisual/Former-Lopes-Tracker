@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:39:19.054280+00:00",
+  "updated_at": "2026-12-21T07:59:36.802994+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,150 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401911236:styles-phipps",
+      "event_id": "401911236",
+      "date": "2026-12-21T01:30Z",
+      "name": "Styles Phipps",
+      "league": "d1",
+      "team": "Nevada",
+      "gcu_years": "",
+      "opponent": "Loyola Chicago",
+      "home": false,
+      "score_for": "89",
+      "score_against": "86",
+      "outcome": "W",
+      "pts": "20",
+      "reb": "6",
+      "ast": "3",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "33"
+        },
+        {
+          "label": "PTS",
+          "value": "20"
+        },
+        {
+          "label": "FG",
+          "value": "6-15"
+        },
+        {
+          "label": "3PT",
+          "value": "3-4"
+        },
+        {
+          "label": "FT",
+          "value": "5-8"
+        },
+        {
+          "label": "REB",
+          "value": "6"
+        },
+        {
+          "label": "AST",
+          "value": "3"
+        },
+        {
+          "label": "TO",
+          "value": "6"
+        },
+        {
+          "label": "STL",
+          "value": "2"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "3"
+        },
+        {
+          "label": "DREB",
+          "value": "3"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911236"
+    },
+    {
+      "id": "d1:401917582:dusty-stromer",
+      "event_id": "401917582",
+      "date": "2026-12-21T00:00Z",
+      "name": "Dusty Stromer",
+      "league": "d1",
+      "team": "San Diego",
+      "gcu_years": "2025–26",
+      "opponent": "Arizona State",
+      "home": false,
+      "score_for": "59",
+      "score_against": "78",
+      "outcome": "L",
+      "pts": "2",
+      "reb": "4",
+      "ast": "1",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "30"
+        },
+        {
+          "label": "PTS",
+          "value": "2"
+        },
+        {
+          "label": "FG",
+          "value": "1-9"
+        },
+        {
+          "label": "3PT",
+          "value": "0-5"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "4"
+        },
+        {
+          "label": "AST",
+          "value": "1"
+        },
+        {
+          "label": "TO",
+          "value": "0"
+        },
+        {
+          "label": "STL",
+          "value": "2"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "4"
+        },
+        {
+          "label": "PF",
+          "value": "1"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917582"
+    },
     {
       "id": "d1:401918062:sammie-yeanay",
       "event_id": "401918062",
