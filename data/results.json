@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:52:59.298212+00:00",
+  "updated_at": "2026-12-22T04:35:53.691577+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,150 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401929194:dennis-evans",
+      "event_id": "401929194",
+      "date": "2026-12-22T01:00Z",
+      "name": "Dennis Evans",
+      "league": "d1",
+      "team": "Oregon State",
+      "gcu_years": "2024–26",
+      "opponent": "New Mexico",
+      "home": true,
+      "score_for": "79",
+      "score_against": "83",
+      "outcome": "L",
+      "pts": "4",
+      "reb": "3",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "12"
+        },
+        {
+          "label": "PTS",
+          "value": "4"
+        },
+        {
+          "label": "FG",
+          "value": "2-3"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "3"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "0"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "2"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "3"
+        },
+        {
+          "label": "PF",
+          "value": "1"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401929194"
+    },
+    {
+      "id": "d1:401917974:evan-boisdur",
+      "event_id": "401917974",
+      "date": "2026-12-22T00:00Z",
+      "name": "Evan Boisdur",
+      "league": "d1",
+      "team": "Abilene Christian",
+      "gcu_years": "2025–26",
+      "opponent": "Florida Gulf Coast",
+      "home": false,
+      "score_for": "74",
+      "score_against": "66",
+      "outcome": "W",
+      "pts": "3",
+      "reb": "2",
+      "ast": "3",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "33"
+        },
+        {
+          "label": "PTS",
+          "value": "3"
+        },
+        {
+          "label": "FG",
+          "value": "1-5"
+        },
+        {
+          "label": "3PT",
+          "value": "0-1"
+        },
+        {
+          "label": "FT",
+          "value": "1-2"
+        },
+        {
+          "label": "REB",
+          "value": "2"
+        },
+        {
+          "label": "AST",
+          "value": "3"
+        },
+        {
+          "label": "TO",
+          "value": "2"
+        },
+        {
+          "label": "STL",
+          "value": "2"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "1"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917974"
+    },
     {
       "id": "gleague:401932996:tyon-grant-foster",
       "event_id": "401932996",
