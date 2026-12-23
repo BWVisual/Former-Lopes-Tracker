@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:55:16.931193+00:00",
+  "updated_at": "2026-12-23T03:49:05.741507+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,374 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401918063:sammie-yeanay",
+      "event_id": "401918063",
+      "date": "2026-12-22T23:00Z",
+      "name": "Sammie Yeanay",
+      "league": "d1",
+      "team": "California",
+      "gcu_years": "",
+      "opponent": "Northeastern",
+      "home": true,
+      "score_for": "73",
+      "score_against": "57",
+      "outcome": "W",
+      "pts": "16",
+      "reb": "6",
+      "ast": "1",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "22"
+        },
+        {
+          "label": "PTS",
+          "value": "16"
+        },
+        {
+          "label": "FG",
+          "value": "7-11"
+        },
+        {
+          "label": "3PT",
+          "value": "0-3"
+        },
+        {
+          "label": "FT",
+          "value": "2-2"
+        },
+        {
+          "label": "REB",
+          "value": "6"
+        },
+        {
+          "label": "AST",
+          "value": "1"
+        },
+        {
+          "label": "TO",
+          "value": "3"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "5"
+        },
+        {
+          "label": "PF",
+          "value": "1"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401918063"
+    },
+    {
+      "id": "d1:401917587:kaleb-smith",
+      "event_id": "401917587",
+      "date": "2026-12-22T22:00Z",
+      "name": "Kaleb Smith",
+      "league": "d1",
+      "team": "Long Beach State",
+      "gcu_years": "2025–26",
+      "opponent": "Portland",
+      "home": true,
+      "score_for": "75",
+      "score_against": "83",
+      "outcome": "L",
+      "pts": "8",
+      "reb": "2",
+      "ast": "3",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "29"
+        },
+        {
+          "label": "PTS",
+          "value": "8"
+        },
+        {
+          "label": "FG",
+          "value": "2-9"
+        },
+        {
+          "label": "3PT",
+          "value": "1-5"
+        },
+        {
+          "label": "FT",
+          "value": "3-6"
+        },
+        {
+          "label": "REB",
+          "value": "2"
+        },
+        {
+          "label": "AST",
+          "value": "3"
+        },
+        {
+          "label": "TO",
+          "value": "3"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "1"
+        },
+        {
+          "label": "PF",
+          "value": "1"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917587"
+    },
+    {
+      "id": "d1:401917587:noah-amenhauser",
+      "event_id": "401917587",
+      "date": "2026-12-22T22:00Z",
+      "name": "Noah Amenhauser",
+      "league": "d1",
+      "team": "Long Beach State",
+      "gcu_years": "",
+      "opponent": "Portland",
+      "home": true,
+      "score_for": "75",
+      "score_against": "83",
+      "outcome": "L",
+      "pts": "8",
+      "reb": "1",
+      "ast": "1",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "15"
+        },
+        {
+          "label": "PTS",
+          "value": "8"
+        },
+        {
+          "label": "FG",
+          "value": "4-6"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "1"
+        },
+        {
+          "label": "AST",
+          "value": "1"
+        },
+        {
+          "label": "TO",
+          "value": "2"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "1"
+        },
+        {
+          "label": "DREB",
+          "value": "0"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917587"
+    },
+    {
+      "id": "gleague:401933006:gabe-mcglothan",
+      "event_id": "401933006",
+      "date": "2026-12-22T22:00Z",
+      "name": "Gabe McGlothan",
+      "league": "gleague",
+      "team": "Maine Celtics",
+      "gcu_years": "",
+      "opponent": "Sioux Falls",
+      "home": false,
+      "score_for": "132",
+      "score_against": "123",
+      "outcome": "W",
+      "pts": "2",
+      "reb": "9",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "30"
+        },
+        {
+          "label": "PTS",
+          "value": "2"
+        },
+        {
+          "label": "FG",
+          "value": "1-4"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "0-1"
+        },
+        {
+          "label": "REB",
+          "value": "9"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "0"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "5"
+        },
+        {
+          "label": "DREB",
+          "value": "4"
+        },
+        {
+          "label": "PF",
+          "value": "0"
+        },
+        {
+          "label": "+/-",
+          "value": "+9"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401933006"
+    },
+    {
+      "id": "gleague:401933006:tyon-grant-foster",
+      "event_id": "401933006",
+      "date": "2026-12-22T22:00Z",
+      "name": "Tyon Grant-Foster",
+      "league": "gleague",
+      "team": "Sioux Falls Skyforce",
+      "gcu_years": "2023–25",
+      "opponent": "Maine",
+      "home": true,
+      "score_for": "123",
+      "score_against": "132",
+      "outcome": "L",
+      "pts": "2",
+      "reb": "0",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "4"
+        },
+        {
+          "label": "PTS",
+          "value": "2"
+        },
+        {
+          "label": "FG",
+          "value": "1-2"
+        },
+        {
+          "label": "3PT",
+          "value": "0-1"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "0"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "1"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "0"
+        },
+        {
+          "label": "PF",
+          "value": "0"
+        },
+        {
+          "label": "+/-",
+          "value": "-4"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401933006"
+    },
     {
       "id": "d1:401917584:dusty-stromer",
       "event_id": "401917584",
