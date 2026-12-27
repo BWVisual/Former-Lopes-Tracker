@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:16:14.272471+00:00",
+  "updated_at": "2026-12-27T23:01:32.176467+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,82 @@
     }
   ],
   "games": [
+    {
+      "id": "gleague:401914717:gabe-mcglothan",
+      "event_id": "401914717",
+      "date": "2026-12-27T18:00Z",
+      "name": "Gabe McGlothan",
+      "league": "gleague",
+      "team": "Maine Celtics",
+      "gcu_years": "",
+      "opponent": "Capital City",
+      "home": true,
+      "score_for": "117",
+      "score_against": "84",
+      "outcome": "W",
+      "pts": "17",
+      "reb": "6",
+      "ast": "2",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "32"
+        },
+        {
+          "label": "PTS",
+          "value": "17"
+        },
+        {
+          "label": "FG",
+          "value": "6-12"
+        },
+        {
+          "label": "3PT",
+          "value": "3-6"
+        },
+        {
+          "label": "FT",
+          "value": "1-1"
+        },
+        {
+          "label": "REB",
+          "value": "6"
+        },
+        {
+          "label": "AST",
+          "value": "2"
+        },
+        {
+          "label": "TO",
+          "value": "0"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "3"
+        },
+        {
+          "label": "DREB",
+          "value": "3"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        },
+        {
+          "label": "+/-",
+          "value": "+33"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401914717"
+    },
     {
       "id": "d1:401917589:dennis-evans",
       "event_id": "401917589",
