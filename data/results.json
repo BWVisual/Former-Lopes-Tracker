@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:52:16.162116+00:00",
+  "updated_at": "2026-12-30T07:27:22.875469+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,154 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401911464:styles-phipps",
+      "event_id": "401911464",
+      "date": "2026-12-30T03:00Z",
+      "name": "Styles Phipps",
+      "league": "d1",
+      "team": "Nevada",
+      "gcu_years": "",
+      "opponent": "South Dakota State",
+      "home": true,
+      "score_for": "86",
+      "score_against": "64",
+      "outcome": "W",
+      "pts": "17",
+      "reb": "1",
+      "ast": "8",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "29"
+        },
+        {
+          "label": "PTS",
+          "value": "17"
+        },
+        {
+          "label": "FG",
+          "value": "5-9"
+        },
+        {
+          "label": "3PT",
+          "value": "0-1"
+        },
+        {
+          "label": "FT",
+          "value": "7-8"
+        },
+        {
+          "label": "REB",
+          "value": "1"
+        },
+        {
+          "label": "AST",
+          "value": "8"
+        },
+        {
+          "label": "TO",
+          "value": "2"
+        },
+        {
+          "label": "STL",
+          "value": "4"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "1"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911464"
+    },
+    {
+      "id": "gleague:401914736:tyon-grant-foster",
+      "event_id": "401914736",
+      "date": "2026-12-29T23:00Z",
+      "name": "Tyon Grant-Foster",
+      "league": "gleague",
+      "team": "Sioux Falls Skyforce",
+      "gcu_years": "2023–25",
+      "opponent": "Rip City",
+      "home": false,
+      "score_for": "117",
+      "score_against": "150",
+      "outcome": "L",
+      "pts": "6",
+      "reb": "7",
+      "ast": "4",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "10"
+        },
+        {
+          "label": "PTS",
+          "value": "6"
+        },
+        {
+          "label": "FG",
+          "value": "2-5"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "1-1"
+        },
+        {
+          "label": "REB",
+          "value": "7"
+        },
+        {
+          "label": "AST",
+          "value": "4"
+        },
+        {
+          "label": "TO",
+          "value": "3"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "2"
+        },
+        {
+          "label": "OREB",
+          "value": "2"
+        },
+        {
+          "label": "DREB",
+          "value": "5"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        },
+        {
+          "label": "+/-",
+          "value": "+10"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401914736"
+    },
     {
       "id": "gleague:401914717:gabe-mcglothan",
       "event_id": "401914717",
