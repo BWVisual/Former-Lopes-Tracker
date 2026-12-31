@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:51:18.135404+00:00",
+  "updated_at": "2026-12-31T22:22:27.915595+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,158 @@
     }
   ],
   "games": [
+    {
+      "id": "gleague:401914750:tyon-grant-foster",
+      "event_id": "401914750",
+      "date": "2026-12-31T20:00Z",
+      "name": "Tyon Grant-Foster",
+      "league": "gleague",
+      "team": "Sioux Falls Skyforce",
+      "gcu_years": "2023–25",
+      "opponent": "Rip City",
+      "home": false,
+      "score_for": "127",
+      "score_against": "133",
+      "outcome": "L",
+      "pts": "0",
+      "reb": "0",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "3"
+        },
+        {
+          "label": "PTS",
+          "value": "0"
+        },
+        {
+          "label": "FG",
+          "value": "0-0"
+        },
+        {
+          "label": "3PT",
+          "value": "0-0"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "0"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "0"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "0"
+        },
+        {
+          "label": "PF",
+          "value": "1"
+        },
+        {
+          "label": "+/-",
+          "value": "0"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401914750"
+    },
+    {
+      "id": "gleague:401914748:gabe-mcglothan",
+      "event_id": "401914748",
+      "date": "2026-12-31T18:00Z",
+      "name": "Gabe McGlothan",
+      "league": "gleague",
+      "team": "Maine Celtics",
+      "gcu_years": "",
+      "opponent": "Motor City",
+      "home": true,
+      "score_for": "118",
+      "score_against": "90",
+      "outcome": "W",
+      "pts": "14",
+      "reb": "10",
+      "ast": "7",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "34"
+        },
+        {
+          "label": "PTS",
+          "value": "14"
+        },
+        {
+          "label": "FG",
+          "value": "6-13"
+        },
+        {
+          "label": "3PT",
+          "value": "2-5"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "10"
+        },
+        {
+          "label": "AST",
+          "value": "7"
+        },
+        {
+          "label": "TO",
+          "value": "2"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "4"
+        },
+        {
+          "label": "OREB",
+          "value": "2"
+        },
+        {
+          "label": "DREB",
+          "value": "8"
+        },
+        {
+          "label": "PF",
+          "value": "2"
+        },
+        {
+          "label": "+/-",
+          "value": "+25"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/nba-development/boxscore/_/gameId/401914748"
+    },
     {
       "id": "d1:401918096:sammie-yeanay",
       "event_id": "401918096",
