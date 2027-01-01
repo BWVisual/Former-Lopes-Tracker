@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:22:27.915595+00:00",
+  "updated_at": "2027-01-01T02:57:02.863280+00:00",
   "tracked": [
     {
       "name": "Braylon Johnson",
@@ -93,6 +93,222 @@
     }
   ],
   "games": [
+    {
+      "id": "d1:401917388:kaleb-smith",
+      "event_id": "401917388",
+      "date": "2026-12-31T23:00Z",
+      "name": "Kaleb Smith",
+      "league": "d1",
+      "team": "Long Beach State",
+      "gcu_years": "2025–26",
+      "opponent": "UC Irvine",
+      "home": true,
+      "score_for": "51",
+      "score_against": "59",
+      "outcome": "L",
+      "pts": "4",
+      "reb": "5",
+      "ast": "0",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "26"
+        },
+        {
+          "label": "PTS",
+          "value": "4"
+        },
+        {
+          "label": "FG",
+          "value": "2-11"
+        },
+        {
+          "label": "3PT",
+          "value": "0-4"
+        },
+        {
+          "label": "FT",
+          "value": "0-0"
+        },
+        {
+          "label": "REB",
+          "value": "5"
+        },
+        {
+          "label": "AST",
+          "value": "0"
+        },
+        {
+          "label": "TO",
+          "value": "4"
+        },
+        {
+          "label": "STL",
+          "value": "1"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "2"
+        },
+        {
+          "label": "DREB",
+          "value": "3"
+        },
+        {
+          "label": "PF",
+          "value": "1"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917388"
+    },
+    {
+      "id": "d1:401917388:noah-amenhauser",
+      "event_id": "401917388",
+      "date": "2026-12-31T23:00Z",
+      "name": "Noah Amenhauser",
+      "league": "d1",
+      "team": "Long Beach State",
+      "gcu_years": "",
+      "opponent": "UC Irvine",
+      "home": true,
+      "score_for": "51",
+      "score_against": "59",
+      "outcome": "L",
+      "pts": "9",
+      "reb": "2",
+      "ast": "1",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "22"
+        },
+        {
+          "label": "PTS",
+          "value": "9"
+        },
+        {
+          "label": "FG",
+          "value": "4-8"
+        },
+        {
+          "label": "3PT",
+          "value": "0-2"
+        },
+        {
+          "label": "FT",
+          "value": "1-2"
+        },
+        {
+          "label": "REB",
+          "value": "2"
+        },
+        {
+          "label": "AST",
+          "value": "1"
+        },
+        {
+          "label": "TO",
+          "value": "3"
+        },
+        {
+          "label": "STL",
+          "value": "0"
+        },
+        {
+          "label": "BLK",
+          "value": "1"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "2"
+        },
+        {
+          "label": "PF",
+          "value": "3"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917388"
+    },
+    {
+      "id": "d1:401917975:evan-boisdur",
+      "event_id": "401917975",
+      "date": "2026-12-31T21:00Z",
+      "name": "Evan Boisdur",
+      "league": "d1",
+      "team": "Abilene Christian",
+      "gcu_years": "2025–26",
+      "opponent": "North Florida",
+      "home": true,
+      "score_for": "69",
+      "score_against": "76",
+      "outcome": "L",
+      "pts": "20",
+      "reb": "1",
+      "ast": "3",
+      "stats": [
+        {
+          "label": "MIN",
+          "value": "27"
+        },
+        {
+          "label": "PTS",
+          "value": "20"
+        },
+        {
+          "label": "FG",
+          "value": "7-15"
+        },
+        {
+          "label": "3PT",
+          "value": "4-6"
+        },
+        {
+          "label": "FT",
+          "value": "2-2"
+        },
+        {
+          "label": "REB",
+          "value": "1"
+        },
+        {
+          "label": "AST",
+          "value": "3"
+        },
+        {
+          "label": "TO",
+          "value": "3"
+        },
+        {
+          "label": "STL",
+          "value": "3"
+        },
+        {
+          "label": "BLK",
+          "value": "0"
+        },
+        {
+          "label": "OREB",
+          "value": "0"
+        },
+        {
+          "label": "DREB",
+          "value": "1"
+        },
+        {
+          "label": "PF",
+          "value": "5"
+        }
+      ],
+      "boxscore_url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917975"
+    },
     {
       "id": "gleague:401914750:tyon-grant-foster",
       "event_id": "401914750",
